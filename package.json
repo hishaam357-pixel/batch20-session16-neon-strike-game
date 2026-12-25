@@ -1,0 +1,1 @@
+{"description":"Neon Strike - a playable browser first-person shooter (raycaster engine, zero dependencies)","engines":{"node":">=18"},"main":"server.js","name":"neon-strike-fps","scripts":{"start":"node server.js"},"version":"1.0.0"}

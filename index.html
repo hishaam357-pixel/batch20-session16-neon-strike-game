@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Neon Strike — Browser FPS</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="540"></canvas>
+
+  <div id="overlay">
+    <div class="panel">
+      <h1>NEON <span>STRIKE</span></h1>
+      <p class="tag">A first-person shooter that runs entirely in your browser.<br>
+      Clear <b>3 waves</b> of rogue drones to win. Do not let them reach you.</p>
+      <div class="controls">
+        <div><kbd>W A S D</kbd> Move</div>
+        <div><kbd>Mouse</kbd> Look / aim</div>
+        <div><kbd>Click</kbd> Shoot</div>
+        <div><kbd>R</kbd> Reload</div>
+        <div><kbd>Shift</kbd> Sprint</div>
+        <div><kbd>P</kbd> Pause</div>
+      </div>
+      <button id="startBtn">▶ &nbsp;CLICK TO PLAY</button>
+      <p class="small">Best on desktop with a mouse. Touch buttons appear on mobile.</p>
+    </div>
+  </div>
+
+  <div id="endOverlay" class="hidden">
+    <div class="panel">
+      <h1 id="endTitle">GAME OVER</h1>
+      <p class="tag" id="endText"></p>
+      <p class="finalScore" id="endScore"></p>
+      <button id="restartBtn">↻ &nbsp;PLAY AGAIN</button>
+    </div>
+  </div>
+
+  <div id="pauseOverlay" class="hidden">
+    <div class="panel small-panel">
+      <h1>PAUSED</h1>
+      <button id="resumeBtn">▶ &nbsp;RESUME</button>
+      <button id="restartBtn2" class="ghost">↻ &nbsp;RESTART</button>
+    </div>
+  </div>
+
+  <div id="touch">
+    <div class="tleft">
+      <button data-k="forward">▲</button>
+      <div><button data-k="left">◀</button><button data-k="back">▼</button><button data-k="right">▶</button></div>
+    </div>
+    <div class="tright">
+      <button data-k="turnL">⟲</button><button data-k="turnR">⟳</button>
+      <button id="fireBtn">FIRE</button>
+      <button id="reloadBtn">R</button>
+    </div>
+  </div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
